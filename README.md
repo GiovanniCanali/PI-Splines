@@ -1,6 +1,6 @@
 # PI-Splines
 
-Official repository of the paper *Trainable Spline Representations for Physics-Informed Learning* [[paper](TODO)].
+Official repository of the paper *Trainable Spline Representations for Physics-Informed Learning* [[paper](https://arxiv.org/abs/2607.15751)].
 
 <figure>
   <img src="img/exponential_results.png" width="800">
@@ -95,7 +95,13 @@ python main.py --model <model> --problem <problem> --order <order> --ctrl <ctrl>
 
 If you find this work useful, please cite:
 ```
-@article{
-    TODO
+@misc{canali2026trainablesplinerepresentationsphysicsinformed,
+      title={Trainable Spline Representations for Physics-Informed Learning}, 
+      author={Giovanni Canali and Nicola Demo and Gianluigi Rozza},
+      year={2026},
+      eprint={2607.15751},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2607.15751}, 
 }
 ```
